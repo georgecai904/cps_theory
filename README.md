@@ -31,7 +31,7 @@
 
 ## 一段提示词，搭起框架
 
-把 [PROMPT.md](PROMPT.md) 全文贴给你的 Agent。它会把这个仓库 clone 成你的**母包**，问你三个问题，再生成你的第一个**工程包**。
+把 [PROMPT.md](PROMPT.md) 全文贴给你的 Agent。它会检查环境、把这个仓库 clone 成你的**母包**、一次问完你的场景，再生成你的第一个**工程包**并自检，最后告诉你以后怎么用。
 
 <p align="center"><img src="图/prompt.jpg" alt="框架提示词" width="100%"></p>
 
