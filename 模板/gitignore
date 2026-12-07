@@ -1,0 +1,31 @@
+# 白名单：默认全部忽略，只放行文本；图片、音视频、压缩包等二进制默认不进 git
+*
+!*/
+!*.md
+!*.json
+!*.jsonl
+!*.txt
+!*.csv
+!*.tsv
+!*.py
+!*.sh
+!*.js
+!*.mjs
+!*.ts
+!*.html
+!*.css
+!*.srt
+!*.toml
+!*.yaml
+!*.yml
+!*.example
+!.gitignore
+!LICENSE
+
+# 即使是文本也不进 git
+.env
+.env.*
+__pycache__/
+.venv/
+venv/
+node_modules/
