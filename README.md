@@ -1,30 +1,68 @@
-# CPS Theory
+<p align="center">
+  <img src="图/hero.gif" alt="CPS：Core AI Agent · Plus for Agent · Split for Purpose" width="100%">
+</p>
 
-**一套让 AI Agent 稳定干活的工作框架。** 一个好大厨，配上足够的工具，再用一套自己喜欢的菜谱，就能稳定做出想要的菜。
+<h1 align="center">CPS Theory</h1>
 
-- **C · Core AI Agent**：用能拿到的最好的大模型来当核心，统筹、审美、把关都归它
-- **P · Plus for Agent**：只给 Agent 做加法：三方接口、命令行工具集中放进武器库，所有项目共用
-- **S · Split for Purpose**：按用途拆开：工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
+<p align="center">
+  <b>让 AI Agent 稳定干活的工作框架</b><br>
+  一个好大厨，配上足够的工具，再用一套自己喜欢的菜谱，就能稳定做出想要的菜。
+</p>
 
-完整法则见 [00_CPS法则.md](00_CPS法则.md)。介绍网站：<https://cps.page.sh.cn>
+<p align="center">
+  <a href="PROMPT.md"><img src="https://img.shields.io/badge/一段提示词-开始搭建-ff6b3d?style=for-the-badge" alt="开始搭建"></a>
+  <a href="https://cps.page.sh.cn"><img src="https://img.shields.io/badge/介绍网站-cps.page.sh.cn-7b83ff?style=for-the-badge" alt="介绍网站"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-36d399?style=for-the-badge" alt="MIT"></a>
+</p>
 
-## 开始
+<p align="center">Claude Code · Codex · Cursor · 任何能读写文件、能跑命令的 Agent</p>
 
-适用于 Claude Code、Codex、Cursor 等任何能读写本机文件、能跑命令的 Agent。
+---
 
-**方式一：让 Agent 自己搭（推荐）**
+## 为什么不直接聊
+
+直接跟 Agent 聊，每次都从零开始：上次认可的做法忘了，踩过的坑再踩一遍，做出来的文件散落各处。CPS 把这些拆开放好，让 Agent **越用越准**：
+
+<p align="center"><img src="图/laws.jpg" alt="CPS 三条法则" width="100%"></p>
+
+- **C · Core AI Agent**：用能拿到的最好的大模型当核心，统筹、审美、把关都归它
+- **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
+- **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
+
+## 一段提示词，搭起框架
 
 把 [PROMPT.md](PROMPT.md) 全文贴给你的 Agent。它会把这个仓库 clone 成你的**母包**，问你三个问题，再生成你的第一个**工程包**。
 
-**方式二：手动**
+<p align="center"><img src="图/prompt.jpg" alt="框架提示词" width="100%"></p>
+
+也可以手动来，两条命令：
+
+<p align="center"><img src="图/demo.jpg" alt="clone 母包、创建工程包" width="100%"></p>
 
 ```bash
 git clone https://github.com/georgecai904/cps_theory.git ~/CPS/cps-theory
-cd ~/CPS/cps-theory
-python3 工具/创建工程包.py coffee-video --产出 "每周 3 条咖啡探店短视频"
+cd ~/CPS/cps-theory && python3 工具/创建工程包.py coffee-video --产出 "每周 3 条咖啡探店短视频" --场景 内容生产
 ```
 
-然后在 `~/CPS/coffee-video/` 里打开你的 Agent，对它说「按宪法把场景工作流补全」。
+然后在 `~/CPS/coffee-video/` 里打开你的 Agent，说「按宪法把场景工作流补全」。
+
+## 三个包，同一个名字
+
+<p align="center"><img src="图/packages.jpg" alt="工程包、输出包、发布包" width="100%"></p>
+
+工程包只放文档和脚本，进 git，越用越准；输出包放素材和过程，用过即弃；发布包放等你动手处理的最终交付。
+
+## 一个循环
+
+<p align="center"><img src="图/loop.jpg" alt="接单 → 规划 → 派工 → 自查 → 交付 → 回流" width="100%"></p>
+
+每次交付后**回流**：只把新偏好、新结论、新坑写回工程包，提交 git。下一次开工，Agent 就带着这些经验。
+
+## 长大以后
+
+<p align="center"><img src="图/kitchen.jpg" alt="共用的后厨" width="100%"></p>
+
+这个仓库只给满足法则的最小骨架。用久了，母包会长出自己的后厨：场景库、角色库、武器库，还有你自己的共享库，所有工程包共用。**武器不预装，用到才加。**
 
 ## 仓库里有什么
 
@@ -44,18 +82,11 @@ cps-theory/                 ← clone 下来就是你的母包
 └─ 工具/创建工程包.py        从模板生成工程包
 ```
 
-生成的东西放在哪：
-
-| 包 | 位置 | 放什么 | 进 git |
-|---|---|---|---|
-| 母包 | `~/CPS/cps-theory/` | 法则、模板、武器库 | 进 |
-| 工程包 | `~/CPS/<名称>/` | 宪法、偏好、结论、脚本 | 进 |
-| 输出包 | `~/Desktop/cps_输出包/<名称>/` | 素材、过程文件、成品 | 不进 |
-| 发布包 | `~/Desktop/cps_发布包/<名称>/` | 等你动手处理的最终交付 | 不进 |
+全部只用 Python 标准库，macOS、Linux、Windows 都能跑。
 
 ## 跟着更新
 
-点右上角 **Watch → Custom → Releases** 订阅新版本。更新母包：
+点右上角 **Star** 收藏，**Watch → Custom → Releases** 订阅新版本，**Fork** 一份改成你自己的母包。更新：
 
 ```bash
 cd ~/CPS/cps-theory && git pull
