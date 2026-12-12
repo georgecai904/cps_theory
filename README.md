@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>让 AI Agent 稳定干活的工作框架</b><br>
-  一个好大厨，配上足够的工具，再用一套自己喜欢的菜谱，就能稳定做出想要的菜。
+  大模型让 AI 会思考，Harness 让 AI 会做事，CPS 让 AI 做过的事情成为可以复用的能力。
 </p>
 
 <p align="center">
@@ -21,11 +21,19 @@
 
 ## 为什么不直接聊
 
-直接跟 Agent 聊，每次都从零开始：上次认可的做法忘了，踩过的坑再踩一遍，做出来的文件散落各处。CPS 把这些拆开放好，让 Agent **越用越准**：
+做网页时，模型可以判断中文乱码可能是编码问题。接入浏览器工具后，Claude Code 能打开页面、检查编码、修改文件，再刷新验证。把这项检查写进工程包，下次做网页就能沿用。
 
-<p align="center"><img src="图/laws.jpg" alt="CPS 三条法则" width="100%"></p>
+| 层次 | 解决的问题 |
+|---|---|
+| 智能 · Model | AI 能不能想明白？ |
+| 行动 · Harness | AI 能不能做出来，做错后改回来？ |
+| 积累 · CPS | 今天验证过的方法，下次能不能直接用？ |
 
-- **C · Core AI Agent**：用能拿到的最好的大模型当核心，统筹、审美、把关都归它
+**Harness 把这一步的结果带回下一次判断，CPS 把这一次的经验带到下一次工作。**
+
+## [CPS 法则](00_CPS法则.md) · 理解 v2.2
+
+- **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 调用工具、带回结果，模型据此修正或交付
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
 - **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
 
@@ -96,7 +104,9 @@ cd ~/CPS/cps-theory && git pull
 
 ## English
 
-CPS Theory is a working framework for AI agents: **C**ore AI Agent (the best model you can get orchestrates and judges), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Paste [PROMPT.md](PROMPT.md) into Claude Code, Codex or any coding agent to bootstrap. Docs are in Chinese.
+The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
+
+CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Paste [PROMPT.md](PROMPT.md) into Claude Code, Codex or any coding agent to bootstrap. Docs are in Chinese.
 
 ## 许可
 
