@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="图/hero.gif" alt="CPS：Core AI Agent · Plus for Agent · Split for Purpose" width="100%">
+  <img src="images/hero.gif" alt="CPS：Core AI Agent · Plus for Agent · Split for Purpose" width="100%">
 </p>
 
 <h1 align="center">CPS Theory</h1>
@@ -31,9 +31,9 @@
 
 **Harness 把这一步的结果带回下一次判断，CPS 把这一次的经验带到下一次工作。**
 
-## [CPS 法则](00_CPS法则.md) · 理解 v2.2
+## [CPS 法则](00_cps_laws.md) · 理解 v2.3
 
-- **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 调用工具、带回结果，模型据此修正或交付
+- **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 加载宪法、调用工具和技能、把子任务交给子 Agent，再带回结果，模型据此修正或交付
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
 - **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
 
@@ -41,34 +41,34 @@
 
 把 [PROMPT.md](PROMPT.md) 全文贴给你的 Agent。它会检查环境、把这个仓库 clone 成你的**母包**、一次问完你的场景，再生成你的第一个**工程包**并自检，最后告诉你以后怎么用。
 
-<p align="center"><img src="图/prompt.jpg" alt="框架提示词" width="100%"></p>
+<p align="center"><img src="images/prompt.jpg" alt="框架提示词" width="100%"></p>
 
 也可以手动来，两条命令：
 
-<p align="center"><img src="图/demo.jpg" alt="clone 母包、创建工程包" width="100%"></p>
+<p align="center"><img src="images/demo.jpg" alt="clone 母包、创建工程包" width="100%"></p>
 
 ```bash
 git clone https://github.com/georgecai904/cps_theory.git ~/CPS/cps-theory
-cd ~/CPS/cps-theory && python3 工具/创建工程包.py coffee-video --产出 "每周 3 条咖啡探店短视频" --场景 内容生产
+cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "每周 3 条咖啡探店短视频" --场景 content_production
 ```
 
 然后在 `~/CPS/coffee-video/` 里打开你的 Agent，说「按宪法把场景工作流补全」。
 
 ## 三个包，同一个名字
 
-<p align="center"><img src="图/packages.jpg" alt="工程包、输出包、发布包" width="100%"></p>
+<p align="center"><img src="images/packages.jpg" alt="工程包、输出包、发布包" width="100%"></p>
 
 工程包只放文档和脚本，进 git，越用越准；输出包放素材和过程，用过即弃；发布包放等你动手处理的最终交付。
 
 ## 一个循环
 
-<p align="center"><img src="图/loop.jpg" alt="接单 → 规划 → 派工 → 自查 → 交付 → 回流" width="100%"></p>
+<p align="center"><img src="images/loop.jpg" alt="接单 → 规划 → 派工 → 自查 → 交付 → 回流" width="100%"></p>
 
-每次交付后**回流**：只把新偏好、新结论、新坑写回工程包，提交 git。下一次开工，Agent 就带着这些经验。
+每次交付后**回流**：只把新偏好、新结论、新坑写回工程包，提交 git。跑稳的步骤做成脚本，还需要判断的做成技能（skill）；绝不能碰的红线交给钩子（hook）自动检查。Claude Code 的自动记忆只留在一台电脑上，写进工程包的经验才会跟着 git 走到每台设备。下一次开工，Agent 就带着这些经验。
 
 ## 长大以后
 
-<p align="center"><img src="图/kitchen.jpg" alt="共用的后厨" width="100%"></p>
+<p align="center"><img src="images/kitchen.jpg" alt="共用的后厨" width="100%"></p>
 
 这个仓库只给满足法则的最小骨架。用久了，母包会长出自己的后厨：场景库、角色库、武器库，还有你自己的共享库，所有工程包共用。**武器不预装，用到才加。**
 
@@ -78,16 +78,16 @@ cd ~/CPS/cps-theory && python3 工具/创建工程包.py coffee-video --产出 "
 cps-theory/                 ← clone 下来就是你的母包
 ├─ AGENTS.md / CLAUDE.md    母包宪法（Agent 每次开工自动读）
 ├─ PROMPT.md                框架提示词：贴给 Agent 一键搭建
-├─ 00_CPS法则.md            理论
-├─ 00_术语表.md             标准说法
-├─ 00_使用说明.md           创建、日常、回流、加武器、加审核、升级
-├─ 模板/                    CPS Theory 模板：每个工程包都从这里复制
-│  ├─ 宪法.md  偏好.md  结论.md  gitignore
-│  └─ 工具/  paths.py（输出包 / 发布包路径）  回流.py（学到的东西写回并提交）
-├─ 场景库/                  工作流起点：通用、调研报告、内容生产
-├─ 角色库/                  审核员（工程包稳定后才加）
-├─ 武器库/                  三方接口和 CLI：清单、能力卡模板、keys.py
-└─ 工具/创建工程包.py        从模板生成工程包
+├─ 00_cps_laws.md            理论
+├─ 00_glossary.md             标准说法
+├─ 00_user_guide.md           创建、日常、回流、加武器、加审核、升级
+├─ templates/               CPS Theory 模板：每个工程包都从这里复制
+│  ├─ constitution.md  preferences.md  decisions.md  gitignore
+│  └─ tools/  paths.py（输出包 / 发布包路径）  record_changes.py（学到的东西写回并提交）
+├─ scenarios/                  工作流起点：通用、调研报告、内容生产
+├─ reviewer_library/                  审核员（工程包稳定后才加）
+├─ armory/                  三方接口和 CLI：清单、能力卡模板、keys.py
+└─ tools/create_package.py        从模板生成工程包
 ```
 
 全部只用 Python 标准库，macOS、Linux、Windows 都能跑。
@@ -106,7 +106,7 @@ cd ~/CPS/cps-theory && git pull
 
 The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
 
-CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Paste [PROMPT.md](PROMPT.md) into Claude Code, Codex or any coding agent to bootstrap. Docs are in Chinese.
+CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. Paste [PROMPT.md](PROMPT.md) into Claude Code, Codex or any coding agent to bootstrap. Docs are in Chinese.
 
 ## 许可
 

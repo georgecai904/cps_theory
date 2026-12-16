@@ -1,34 +1,37 @@
-# CPS 母包
+# CPS Parent Package
 
-这里是所有工程包的源头。每次开工先读本文件；沟通用语以 `00_术语表.md` 为准，理论见 `00_CPS法则.md`，操作步骤见 `00_使用说明.md`。母包本身也要保持精简。
+Read this file first on every task. Keep the parent lean. Use `00_glossary.md` for terminology, `00_cps_laws.md` for theory and `00_user_guide.md` for procedures. Write engineering guidance, preferences, findings and code in English. Use the user's language in conversation and the requested language for deliverables. Preserve literal commands, identifiers, quotations and data contracts.
 
-## 目录
-- `00_CPS法则.md`：理论
-- `00_术语表.md`：标准说法；新名词先加到这里再使用
-- `00_使用说明.md`：创建工程包、日常使用、回流、加武器、加审核、升级母包
-- `PROMPT.md`：框架提示词（贴给新 Agent 一键搭建）
-- `模板/`：CPS Theory 模板，每个工程包都从它复制：宪法、偏好、结论、`gitignore`、`工具/`（`paths.py`、`回流.py`）
-- `场景库/`：场景工作流的起点，每个场景一份 `场景.md`
-- `角色库/`：审核员；新工程包默认不带，流程和偏好稳定后才加（`00_加审核员.md`）
-- `武器库/`：三方接口和 CLI，所有工程包共用；`00_清单.md` 是总表，`_卡片模板.md` 是新武器的卡片格式，`_公共/keys.py` 统一读 key
-- `工具/创建工程包.py`：从模板生成工程包
+## Directory Guide
 
-## 位置
-- 母包：`~/CPS/cps-theory/`（本目录）
-- 工程包：`~/CPS/<名称>/`，和母包同级
-- 输出包：`~/Desktop/cps_输出包/<名称>/`（环境变量 `CPS_OUTPUT_ROOT` 可改），不进 git
-- 发布包：`~/Desktop/cps_发布包/<名称>/`（`CPS_PUBLISH_ROOT` 可改），等用户动手处理的最终交付，用户处理完自己删
-- 母包不在 `~/CPS/cps-theory` 时，设环境变量 `CPS_HOME` 指向母包
+- `00_cps_laws.md` defines the principles.
+- `00_glossary.md` defines canonical terms. Register new terms before using them.
+- `00_user_guide.md` covers creation, daily work, lessons, capabilities, reviewers and upgrades.
+- `PROMPT.md` is the setup prompt for a new agent.
+- `templates/` provides the constitution, `preferences.md`, `decisions.md`, gitignore and the helpers `tools/paths.py` and `tools/record_changes.py`.
+- `scenarios/` holds one `scenario.md` workflow per scenario.
+- `reviewer_library/` holds review cards. Omit reviewers until the workflow and preferences stabilize. See `00_add_reviewers.md`.
+- `armory/` holds shared APIs and CLIs. Start with `00_index.md`, use `_card_template.md` for new capabilities and retrieve keys through `_common/keys.py`.
+- `tools/create_package.py` generates packages from the template.
 
-## 用户这样说时
-- **「创建工程包：X」**：按 `00_使用说明.md`「创建工程包」。一次问完名称、产出、现在怎么做，已经知道的不再问；武器不问也不预装，用到才记；审核员默认不带
-- **「加武器：X」「接入 X」**：按 `00_使用说明.md`「加一件武器」
-- **「加审核员」**（在工程包里说）：按 `角色库/00_加审核员.md`
-- **「提升」**：某个工程包里磨出了更好的场景工作流、角色卡或模板，用户同意后复制回母包
+## Locations
 
-## 母包自己的规则
-- 每个文件只留最新版，历史在 git 里；不留调研过程
-- 能力卡必须写清状态：已验证 / 待实测 / 待接入 / 暂不使用
-- key / token 明文永远不进母包、工程包、日志或 git
-- 改完提交：`git add -A && git commit -m "<改了什么>"`
-- 改了用法或流程，同步更新 `00_使用说明.md`
+- Parent at `~/CPS/cps-theory/`. Set CPS_HOME to the parent if installed elsewhere.
+- Engineering packages alongside it at `~/CPS/<名称>/`.
+- Outputs outside Git at `~/Desktop/cps_输出包/<名称>/`. Override with CPS_OUTPUT_ROOT.
+- Completed user action items at `~/Desktop/cps_发布包/<名称>/`. Override with CPS_PUBLISH_ROOT. The user removes items after processing.
+
+## Requests
+
+- **创建工程包：X**. Follow 创建工程包 in `00_user_guide.md`. Ask for missing name, output and current process together. Do not repeat questions. Skip reviewers by default. Neither ask about nor preload capabilities. Record only those used.
+- **加武器：X / 接入 X**. Follow 加一件武器 in `00_user_guide.md`.
+- **加审核员** inside a package. Follow `reviewer_library/00_add_reviewers.md`.
+- **提升**. Copy improved workflows, role cards or templates back to the parent only with the user's approval.
+
+## Maintenance
+
+- Keep only the latest files. Use Git for history. Exclude research intermediates.
+- Explicitly mark each capability verified (已验证), awaiting testing (待实测), awaiting integration (待接入) or paused (暂不使用).
+- Never store plaintext keys or tokens in the parent, engineering packages, logs or Git.
+- After edits commit with `git add -A && git commit -m "<改了什么>"`.
+- Update `00_user_guide.md` whenever procedures or usage change.

@@ -16,7 +16,7 @@
    - 我给了自己 Fork 的仓库地址，就 clone 我的；否则 `git clone https://github.com/georgecai904/cps_theory.git <根目录>/cps-theory`
    - 母包位置已经有东西：是这个仓库的 clone 就 `git pull`；不是就停下问我，不覆盖
    - 连不上 GitHub：下载 <https://github.com/georgecai904/cps_theory/archive/refs/heads/main.zip>，解压成 `<根目录>/cps-theory`，再 `git init` 并提交一次
-4. 依次读母包的 `AGENTS.md`、`00_CPS法则.md`、`00_术语表.md`、`00_使用说明.md`、`场景库/` 下每个 `场景.md`
+4. 依次读母包的 `AGENTS.md`、`00_cps_laws.md`、`00_glossary.md`、`00_user_guide.md`、`scenarios/` 下每个 `scenario.md`
 
 ## 三、第二步：一次问完我这四件事
 
@@ -29,21 +29,21 @@
 
 ## 四、第三步：生成工程包
 
-1. 从 `场景库/` 挑最接近的场景（都不像就用 `通用`），在母包里运行（`python3` 换成第一步找到的命令）：
-   `python3 工具/创建工程包.py <名称> --产出 "<产出>" --场景 <场景>`
+1. 从 `scenarios/` 挑最接近的场景（都不像就用 `general`（通用）），在母包里运行（`python3` 换成第一步找到的命令）：
+   `python3 tools/create_package.py <名称> --产出 "<产出>" --场景 <场景>`
 2. 进新工程包，改宪法 `AGENTS.md`：
    - 「场景工作流」改成我的场景：按工作循环（接单 → 规划 → 派工 → 自查 → 交付 → 回流）展开，每一步写清「做什么、用哪个能力、产出放哪、过线标准」；只写这个场景特有的，不抄通用规则
    - 「能力」一节：我手头已有、工作流会用到的，各记一行；工作流需要、但我还没有的，标「待接入」
-3. 我在第三节说过的偏好（喜欢什么、不要什么），按「做什么 + 为什么 + 日期」写进 `偏好.md`
-4. 第 3 题里我已有的工具，在母包 `武器库/` 照 `_卡片模板.md` 各建一张能力卡，状态写「待实测」，并登记进 `武器库/00_清单.md`；key 一律不写进文件，告诉我用 `武器库/_公共/keys.py` 开头写的哪种方式放
+3. 我在第三节说过的偏好（喜欢什么、不要什么），按「做什么 + 为什么 + 日期」写进 `preferences.md`
+4. 第 3 题里我已有的工具，在母包 `armory/` 照 `_card_template.md` 各建一张能力卡，状态写「待实测」，并登记进 `armory/00_index.md`；key 一律不写进文件，告诉我用 `armory/_common/keys.py` 开头写的哪种方式放
 5. 工程包和母包各提交一次 git
 
 ## 五、第四步：自检（全部通过才往下走）
 
 - `AGENTS.md` 里没有残留的 `{{…}}`；场景工作流每一步都有过线标准
-- 在工程包里跑 `python3 工具/paths.py`，确认打印的输出包路径是 `~/Desktop/cps_输出包/<名称>`
+- 在工程包里跑 `python3 tools/paths.py`，确认打印的输出包路径是 `~/Desktop/cps_输出包/<名称>`
 - `git log` 能看到工程包的提交；`git status` 是干净的
-- 跑 `python3 <母包>/武器库/_公共/keys.py --scan <工程包>`，没有明文 key
+- 跑 `python3 <母包>/armory/_common/keys.py --scan <工程包>`，没有明文 key
 
 ## 六、第五步：交给我
 

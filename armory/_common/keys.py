@@ -6,7 +6,7 @@
   3. ~/.cps/keys.env 里的 <服务名>=<key>（不在任何 git 仓库里；建议 chmod 600）
 
 用法：
-  import sys; sys.path.insert(0, "<武器库>/_公共"); import keys
+  import sys; sys.path.insert(0, "<武器库>/_common"); import keys
   key = keys.get("openai-api-key")
 
   python3 keys.py --check <服务名>   看这个 key 能不能读到（不打印 key）
