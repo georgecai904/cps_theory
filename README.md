@@ -37,13 +37,20 @@
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
 - **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
 
-## 一段提示词，搭起框架
+## 100 字提示词，搭起你的 CPS
 
-把 [PROMPT.md](PROMPT.md) 全文贴给你的 Agent。它会检查环境、把这个仓库 clone 成你的**母包**、一次问完你的场景，再生成你的第一个**工程包**并自检，最后告诉你以后怎么用。
+新建一个空文件夹，在里面打开 Claude Code，粘贴：
 
-<p align="center"><img src="images/prompt.jpg" alt="框架提示词" width="100%"></p>
+```text
+把这里建成CPS母包，规则写进CLAUDE.md：你边做边验证；工程包只记做法，成品另放；武器包是工具加用法，共用；做完写回经验。再逐个提问，带我建首个工程包（常做的事）和武器包（缺的工具），并跑通。
+```
 
-也可以手动来，两条命令：
+它会建好**母包**，再一次问你一个问题，带你做出第一个**工程包**和第一个**武器包**，并各跑通一次。
+
+- 第一次选一件不需要账号的小事，比如整理周报
+- 密码和 API key 不要写进文件，也不要发到对话里
+
+想要带模板、场景库和审核员的完整骨架，clone 这个仓库：
 
 <p align="center"><img src="images/demo.jpg" alt="clone 母包、创建工程包" width="100%"></p>
 
@@ -77,7 +84,7 @@ cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "�
 ```
 cps-theory/                 ← clone 下来就是你的母包
 ├─ AGENTS.md / CLAUDE.md    母包宪法（Agent 每次开工自动读）
-├─ PROMPT.md                框架提示词：贴给 Agent 一键搭建
+├─ PROMPT.md                100 字提示词：在空文件夹里贴给 Claude Code
 ├─ 00_cps_laws.md            理论
 ├─ 00_glossary.md             标准说法
 ├─ 00_user_guide.md           创建、日常、回流、加武器、加审核、升级
@@ -106,7 +113,7 @@ cd ~/CPS/cps-theory && git pull
 
 The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
 
-CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. Paste [PROMPT.md](PROMPT.md) into Claude Code, Codex or any coding agent to bootstrap. Docs are in Chinese.
+CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a 100-character prompt. Docs are in Chinese.
 
 ## 许可
 
