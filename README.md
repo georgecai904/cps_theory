@@ -5,7 +5,7 @@
 <h1 align="center">CPS Theory</h1>
 
 <p align="center">
-  <b>让 AI Agent 稳定干活的工作框架</b><br>
+  <b>一种使用 AI 的方式，把 AI Agent 的价值发挥到最大</b><br>
   大模型让 AI 会思考，Harness 让 AI 会做事，CPS 让 AI 做过的事情成为可以复用的能力。
 </p>
 
@@ -31,7 +31,7 @@
 
 **Harness 把这一步的结果带回下一次判断，CPS 把这一次的经验带到下一次工作。**
 
-## [CPS 法则](00_cps_laws.md) · 理解 v2.3
+## [CPS 法则](00_cps_laws.md) · 理解 v2.4
 
 - **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 加载宪法、调用工具和技能、把子任务交给子 Agent，再带回结果，模型据此修正或交付
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
@@ -133,7 +133,7 @@ cd ~/CPS/cps-theory && git pull
 
 The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
 
-CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
+CPS Theory is a way of working with AI agents to get the most value from them. It is not a template or a skill. It has three parts: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
 
 ## 许可
 
