@@ -37,27 +37,37 @@
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
 - **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
 
-## 100 字提示词，搭起你的 CPS
+## 一段提示词，搭起你的 CPS
 
 新建一个空文件夹，在里面打开 Claude Code，粘贴：
 
-```text
-在此建CPS：母包独立目录，放CLAUDE.md规则和武器库；工程包与它同级并引用，只记做法；素材成品放桌面输出包。边做边验证，写回经验。逐个问我，建首个工程包（常做的事）和武器包（缺的工具）并跑通。
-```
+```markdown
+# 搭建 CPS
 
-它会建好**母包**，再一次问你一个问题，带你做出第一个**工程包**和第一个**武器包**，并各跑通一次：
+在当前文件夹帮我搭建 CPS：让做过的事，变成下次能直接用的能力。
 
-```
-你的文件夹/
-├─ 母包/      CLAUDE.md 规则 + 武器库/（武器包都放这里）
-└─ 工程包/    和母包同级，引用母包，只记做法
+## 结构
+- `母包/`：共用规则 `CLAUDE.md` 和 `武器库/`
+- `母包/武器库/<武器包>/`：一个工具加一张用法卡，所有工程包共用
+- `<工程包>/`：和母包同级，一件常做的事建一个。`CLAUDE.md` 第一行写 `@../母包/CLAUDE.md`，下面只记步骤、标准和偏好
+- `桌面/输出包/<工程包>/`：素材和成品都放这里
 
-桌面/
-└─ 输出包/    素材和成品
+## 规则（写进母包）
+1. 边做边验证，没验证的直接说
+2. 做完写回经验：做法写进工程包，工具的坑写进用法卡
+3. 密码和 API key 不写进任何文件
+
+## 开始
+每次只问我一个问题，并附上你的推荐：
+1. 我最常重复做什么？据此建第一个工程包
+2. 哪一步缺工具？你来提议，我同意后建第一个武器包
+
+最后用一个真实任务跑通，再告诉我以后怎么用。
 ```
 
 - 第一次选一件不需要账号的小事，比如整理周报
-- 密码和 API key 不要写进文件，也不要发到对话里
+- 不知道怎么答，就说「用你推荐的」
+- 密码和 API key 也不要发到对话里
 
 想要带模板、场景库和审核员的完整骨架，clone 这个仓库：
 
@@ -93,7 +103,7 @@ cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "�
 ```
 cps-theory/                 ← clone 下来就是你的母包
 ├─ AGENTS.md / CLAUDE.md    母包宪法（Agent 每次开工自动读）
-├─ PROMPT.md                100 字提示词：在空文件夹里贴给 Claude Code
+├─ PROMPT.md                一段提示词：在空文件夹里贴给 Claude Code
 ├─ 00_cps_laws.md            理论
 ├─ 00_glossary.md             标准说法
 ├─ 00_user_guide.md           创建、日常、回流、加武器、加审核、升级
@@ -122,7 +132,7 @@ cd ~/CPS/cps-theory && git pull
 
 The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
 
-CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a 100-character prompt. Docs are in Chinese.
+CPS Theory is a working framework for AI agents: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
 
 ## 许可
 

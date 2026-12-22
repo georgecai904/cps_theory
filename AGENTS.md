@@ -7,7 +7,7 @@ Read this file first on every task. Keep the parent lean. Use `00_glossary.md` f
 - `00_cps_laws.md` defines the principles.
 - `00_glossary.md` defines canonical terms. Register new terms before using them.
 - `00_user_guide.md` covers creation, daily work, lessons, capabilities, reviewers and upgrades.
-- `PROMPT.md` is the 100-character starter prompt: paste it into Claude Code in an empty folder.
+- `PROMPT.md` is the starter prompt: paste it into Claude Code in an empty folder.
 - `templates/` provides the constitution, `preferences.md`, `decisions.md`, gitignore and the helpers `tools/paths.py` and `tools/record_changes.py`.
 - `scenarios/` holds one `scenario.md` workflow per scenario.
 - `reviewer_library/` holds review cards. Omit reviewers until the workflow and preferences stabilize. See `00_add_reviewers.md`.
