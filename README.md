@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="PROMPT.md"><img src="https://img.shields.io/badge/一段提示词-开始搭建-ff6b3d?style=for-the-badge" alt="开始搭建"></a>
-  <a href="https://cps.page.sh.cn"><img src="https://img.shields.io/badge/介绍网站-cps.page.sh.cn-7b83ff?style=for-the-badge" alt="介绍网站"></a>
+  <a href="https://www.cpstheory.com"><img src="https://img.shields.io/badge/介绍网站-cpstheory.com-7b83ff?style=for-the-badge" alt="介绍网站"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-36d399?style=for-the-badge" alt="MIT"></a>
 </p>
 
