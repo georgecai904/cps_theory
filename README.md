@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>一个让你在 AI 时代持续沉淀的顶级思维</b><br>
-  借天下之智，用天下之器，成自己之术。<br>
+  借万物之智，用天下之器，成自己之术。<br>
   CPS 是一种使用 AI 的方式，是思维，不是模板，也不是 skill。
 </p>
 
@@ -59,7 +59,7 @@
 ```markdown
 # 搭建 CPS
 
-在当前文件夹帮我搭建 CPS：借天下之智，用天下之器，成自己之术。
+在当前文件夹帮我搭建 CPS：借万物之智，用天下之器，成自己之术。
 
 ## 心：你来统管全局
 - 你是总控，也是总调度：理解目标，决定怎么做，调用工具或派给别的 AI，检查结果，再交付
@@ -176,7 +176,7 @@ cd ~/CPS/cps-theory && git pull
 
 ## English
 
-**Borrow the best minds, use the best instruments, and build a craft of your own.**
+**Borrow wisdom from all things, use the best instruments, and build a craft of your own.**
 
 CPS is a way of working with AI. It is a way of thinking, not a template or a skill.
 
