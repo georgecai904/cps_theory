@@ -1,12 +1,9 @@
-<p align="center">
-  <img src="images/hero.gif" alt="CPS：Core AI Agent · Plus for Agent · Split for Purpose" width="100%">
-</p>
-
 <h1 align="center">CPS Theory</h1>
 
 <p align="center">
-  <b>一种使用 AI 的方式，把 AI Agent 的价值发挥到最大</b><br>
-  大模型让 AI 会思考，Harness 让 AI 会做事，CPS 让 AI 做过的事情成为可以复用的能力。
+  <b>一个让你在 AI 时代持续沉淀的顶级思维</b><br>
+  借天下之智，用天下之器，成自己之术。<br>
+  CPS 是一种使用 AI 的方式，是思维，不是模板，也不是 skill。
 </p>
 
 <p align="center">
@@ -19,56 +16,85 @@
 
 ---
 
-## 为什么不直接聊
+最聪明的模型，人人能用；好用的工具，人人能装。只有术出自你做过的事，别人拿不走。AI 会越来越强，CPS 要让你跟着它一起变强。
 
-做网页时，模型可以判断中文乱码可能是编码问题。接入浏览器工具后，Claude Code 能打开页面、检查编码、修改文件，再刷新验证。把这项检查写进工程包，下次做网页就能沿用。
+## 心、器、术
+| | 是什么 | 动作 | 追求 | 缺了它 |
+|---|---|---|---|---|
+| **C · Core · 心** | 让最好的大模型和最好的 Harness 做总控、总调度 | 合 | 强 | 有器无主，工具越多越乱 |
+| **P · Plus · 器** | 封装一切可以复用的能力为武器卡，供总控使用 | 加 | 多 | 有心无力，想得到做不到 |
+| **S · Split · 术** | 把 SOP 抽象拆出来，把结果拆出去 | 拆 | 精 | 事过无痕，永远从头开始 |
 
-| 层次 | 解决的问题 |
-|---|---|
-| 智能 · Model | AI 能不能想明白？ |
-| 行动 · Harness | AI 能不能做出来，做错后改回来？ |
-| 积累 · CPS | 今天验证过的方法，下次能不能直接用？ |
+### C · Core · 心：最强的能力，放在影响全局的位置
+- **常见做法**：同时用好几个 AI，自己在中间复制粘贴、传话、挑结果。总控其实是你自己，AI 再强也只管得到一小段。
+- **换成 CPS**：选最好的大模型和最好的 Harness，把全局交给它。大模型是总控，管判断：理解目标，决定怎么做，检查结果。Harness 是总调度，管行动：用什么工具，派给哪个 AI，把结果收回来。
+- 其他 AI 照样用，由它来调度。最好的会更替，位置不变；今天我们选 Claude Code。
 
-**Harness 把这一步的结果带回下一次判断，CPS 把这一次的经验带到下一次工作。**
+### P · Plus · 器：封装一切可以复用的能力
+- **常见做法**：结果不满意，就把提示词越写越长，把每一步都规定死。它最多做到你想得到的程度。
+- **换成 CPS**：少给限制，给总控做加法。凡是能复用的能力，工具也好，做成的方法也好，都封装成武器卡，供总控使用。
+- 一张武器卡写清四件事：能做什么、什么时候用、怎么调用、有什么坑。封装以后，总控看得懂、调得动、用得稳。加一张，所有的事都能用。
 
-## [CPS 法则](00_cps_laws.md) · 理解 v2.5
+### S · Split · 术：留下做法，放走结果
+- **常见做法**：成品拿走，对话关掉，做法也跟着没了，下次从头再来。
+- **换成 CPS**：做完一件事，拆两次。
+  - **把 SOP 抽象出来**，留给下一次。去掉只属于这一次的，剩下的才是 SOP：「这周先写销售涨了 12%」抽象成「先写最重要的结果，再写原因」。
+  - **把结果拆出去**，另外存放。结果不混在里面，SOP 才又小又清楚。
+- 每次做完问两句：哪些下次还用得上？哪些到此为止？用一次，改一次，越用越精。
 
-- **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 加载宪法、调用工具和技能、把子任务交给子 Agent，再带回结果，模型据此修正或交付
-- **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
-- **S · Split for Purpose**：按用途拆开，工程包只记「菜是怎么做的」，做出来的菜放输出包，端上桌的放发布包
+## 合起来，是道
+> **心御器，器成事，事生术，术归心。**
 
-## 一段提示词，搭起你的 CPS
+- 心不靠术，每次都要重新摸索；术不靠心，会变成死规矩；器不靠心和术，只是一堆工具。
+- 心会更替，器会增加，术会精进，道不变。三者这样转下去的规律，就是 CPS。
 
-新建一个空文件夹，在里面打开 Claude Code，粘贴：
+比如写周报。你只说「写这周的周报」，总控判断这周该突出什么，调度查数据、做图表、发邮件的武器卡，检查后交付。「先讲结果、只写三件事、不要客套话」是 SOP，留下；这周那份周报是结果，发出去，归档。下周还是同一句话，写得更好。再加一张配音卡，就能多一段语音播报。
+
+完整的法则见 [00_cps_laws.md](00_cps_laws.md)，理解 v3.0。
+
+## 从一件小事开始
+
+新建一个空文件夹，在里面打开 Claude Code，粘贴。这只是一种做法，可以按自己的方式改。
 
 ```markdown
 # 搭建 CPS
 
-在当前文件夹帮我搭建 CPS：让做过的事，变成下次能直接用的能力。
+在当前文件夹帮我搭建 CPS：借天下之智，用天下之器，成自己之术。
 
-## 结构
-- `母包/`：共用规则 `AGENTS.md` 和 `武器库/`
-- `母包/武器库/<武器包>/`：一个工具加一张用法卡，所有工程包共用
-- `<工程包>/`：和母包同级，一件常做的事建一个。`AGENTS.md` 第一行写 `先读 @../母包/AGENTS.md`，下面只记步骤、标准和偏好
-- 每个 `AGENTS.md` 旁边放一个 `CLAUDE.md`，只写一行 `@AGENTS.md`，给 Claude Code 读
-- `桌面/输出包/<工程包>/`：素材和成品都放这里
+## 心：你来统管全局
+- 你是总控，也是总调度：理解目标，决定怎么做，调用工具或派给别的 AI，检查结果，再交付
+- 共用的规矩写进 `AGENTS.md`，写短；旁边放一个 `CLAUDE.md`，只写一行 `@AGENTS.md`
 
-## 规则（写进母包）
-1. 边做边验证，没验证的直接说
-2. 做完写回经验：做法写进工程包，工具的坑写进用法卡
-3. 密码和 API key 不写进任何文件
+## 器：封装一切可以复用的能力
+- 放在 `器/`，一项能力一张武器卡，写清四件事：能做什么、什么时候用、怎么调用、有什么坑
+- 用到才加，不预先装。加一张，所有的事都能用
+
+## 术：留下做法，放走结果
+- 放在 `术/`，一件常做的事一个文件，只记步骤、标准和偏好
+- 做完一件事，拆两次：下次还用得上的，抽象成 SOP，写回 `术/`；只属于这一次的，放进系统桌面的 `结果/`，不留在这里
+
+## 规矩（写进 `AGENTS.md`）
+1. 开工先读对应的术，再看有哪些器可用
+2. 边做边验证，没验证的直接说
+3. 做完改术：用一次，改一次。新的偏好写进去，过时的删掉
+4. 密码和 API key 不写进任何文件
+5. 花钱、发送、删除之前，先问我
 
 ## 开始
 每次只问我一个问题，并附上你的推荐：
-1. 我最常重复做什么？据此建第一个工程包
-2. 哪一步缺工具？你来提议，我同意后建第一个武器包
+1. 我最常重复做什么？据此写第一份术
+2. 哪一步缺能力？你来提议，我同意后做第一张武器卡
 
-最后用一个真实任务跑通，再告诉我以后怎么用（做事时打开对应的工程包文件夹）。
+最后用一个真实任务跑通，示例数据要标明。再告诉我：留下了什么，放走了什么，下次我只要说哪一句话。
 ```
 
 - 第一次选一件不需要账号的小事，比如整理周报
 - 不知道怎么答，就说「用你推荐的」
 - 密码和 API key 也不要发到对话里
+
+## 我们的一种做法
+
+上面是思维，放到什么事上都成立。下面是我们在工程上的做法，你可以照搬，也可以只取一部分。
 
 想要带模板、场景库和审核员的完整骨架，clone 这个仓库：
 
@@ -81,13 +107,13 @@ cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "�
 
 然后在 `~/CPS/coffee-video/` 里打开你的 Agent，说「按宪法把场景工作流补全」。
 
-## 三个包，同一个名字
+### 三个包，同一个名字
 
 <p align="center"><img src="images/packages.jpg" alt="工程包、输出包、发布包" width="100%"></p>
 
 工程包只放文档和脚本，进 git，越用越准；输出包放素材和过程，用过即弃；发布包放等你动手处理的最终交付。
 
-## 从哪个包打开
+### 从哪个包打开
 
 | | 文档包 | 工程包 | 程序包 |
 |---|---|---|---|
@@ -95,37 +121,35 @@ cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "�
 | 什么时候建 | 开始探索时 | 基础流程跑通后 | 需要存数据、有页面可看时 |
 | 什么时候打开 | 调研、调整系统、设计工作流 | 平时稳定执行 | 看数据；Agent 通过 MCP 调用 |
 
-三个包都围着一个 SOP 转，以做自媒体为例：
+三个包围着同一件事转：在文档包里想清楚怎么做，写进工程包照着做，做完的数据存进程序包；看出问题，再回文档包改做法。
 
-| 内容发布 SOP | 在哪个包 | 做什么 |
-|---|---|---|
-| **执行 SOP**：每次更新都照着做 | 工程包 | 选题、写稿、做封面、排版、发布，每次步骤和标准一样 |
-| **想清楚 SOP 怎么做** | 文档包 | 调研读者关心什么、同行怎么做，定下账号定位、选题标准和文风，再写进工程包 |
-| **承载 SOP 的数据并汇报** | 程序包 | 存下每篇内容的选题、发布时间和数据；看板汇报更新进度、哪类选题受欢迎、哪篇涨粉多 |
-| **改进 SOP** | 回到文档包 | 看板显示某类选题没人看，就回来查原因、调整方向，再改工程包 |
+换一件事，还是这三个包：
 
-数据平台按大场景切分，不混成一个大系统。同一篇内容，内容平台看多少人读、涨了多少粉，财务平台看制作花了多少、带来多少收入；问「哪类选题值得多做」，AI 通过 MCP 从两边取数，算完给建议，人来拍板。
+| 比如 | 文档包：想清楚 | 工程包：照着做 | 程序包：看结果 |
+|---|---|---|---|
+| **做自媒体** | 读者爱看什么，选题怎么定 | 选题、写稿、排版、发布 | 每篇的阅读和涨粉 |
+| **招人** | 要什么样的人，怎么判断 | 筛简历、约面试、写评价 | 每个岗位进行到哪一步 |
+| **办活动** | 办给谁，花多少，怎么算成功 | 邀请、布置、签到、回访 | 来了多少人，花了多少钱 |
 
-这个仓库带工程包的模板，文档包和程序包按你的需要自己建。
+数据平台按大场景切分，不混成一个大系统：内容、客户、财务各管各的。问「A 和 B，哪个值得多做」，AI 通过 MCP 去几边取数，算完给建议，人来拍板。
 
-## 一个循环
+这个仓库带工程包的模板；文档包和程序包用[补充提示词](PROMPT_ADDON.md)加，需要哪个加哪个。
+
+### 一个循环
 
 <p align="center"><img src="images/loop.jpg" alt="接单 → 规划 → 派工 → 自查 → 交付 → 回流" width="100%"></p>
 
 每次交付后**回流**：只把新偏好、新结论、新坑写回工程包，提交 git。跑稳的步骤做成脚本，还需要判断的做成技能（skill）；绝不能碰的红线交给钩子（hook）自动检查。Claude Code 的自动记忆只留在一台电脑上，写进工程包的经验才会跟着 git 走到每台设备。下一次开工，Agent 就带着这些经验。
 
-## 长大以后
-
-<p align="center"><img src="images/kitchen.jpg" alt="共用的后厨" width="100%"></p>
-
-这个仓库只给满足法则的最小骨架。用久了，母包会长出自己的后厨：场景库、角色库、武器库，还有你自己的共享库，所有工程包共用。**武器不预装，用到才加。**
+这个仓库只给最小骨架。用久了，母包会长出场景库、角色库、武器库，还有你自己的共享库，所有工程包共用。**武器不预装，用到才加。**
 
 ## 仓库里有什么
 
 ```
 cps-theory/                 ← clone 下来就是你的母包
 ├─ AGENTS.md / CLAUDE.md    母包宪法（Agent 每次开工自动读）
-├─ PROMPT.md                一段提示词：在空文件夹里贴给 Claude Code
+├─ PROMPT.md                一段提示词：在空文件夹里贴给 Claude Code，按心、器、术搭起来
+├─ PROMPT_ADDON.md          补充提示词：给已有的 CPS 加文档包、程序包
 ├─ 00_cps_laws.md            理论
 ├─ 00_glossary.md             标准说法
 ├─ 00_user_guide.md           创建、日常、回流、加武器、加审核、升级
@@ -152,9 +176,17 @@ cd ~/CPS/cps-theory && git pull
 
 ## English
 
-The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
+**Borrow the best minds, use the best instruments, and build a craft of your own.**
 
-CPS Theory is a way of working with AI agents to get the most value from them. It is not a template or a skill. It has three parts: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. Ideas and research start in a document package, stable workflows run from a project package, and data and dashboards live in program packages, one per major business area, which the agent reaches through MCP. All three revolve around one SOP. Take a content creator: the project package runs the publishing SOP the same way every time (pick a topic, write, design the cover, lay out, publish). The document package is where you research your readers and peers and settle positioning, topic criteria and voice. The program package stores the data each piece produces and reports it on a dashboard: what is scheduled, which topics land, which posts bring followers. When the dashboard shows a type of topic falling flat, you go back to the document package, rethink it, then update the project package. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
+CPS is a way of working with AI. It is a way of thinking, not a template or a skill.
+
+- **C, Core: the mind.** Put the best model and the best harness in charge of the whole: the model judges, the harness dispatches tools and other AIs. We use Claude Code today; the best will change, the position will not.
+- **P, Plus: the instruments.** Package every reusable capability as a weapon card for the mind to use. Each card says what it does, when to use it, how to call it and what to watch out for.
+- **S, Split: the craft.** After each job, split twice: abstract the SOP and keep it, move the result out and let it go. The craft gets sharper with every use.
+
+The mind directs the instruments, the instruments get things done, the work yields craft, and the craft returns to the mind. That cycle is CPS.
+
+To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md). The packages, templates and scripts in this repository are one engineering approach; change them freely. Already using this structure? [PROMPT_ADDON.md](PROMPT_ADDON.md) adds a document package or a program package. Docs are in Chinese.
 
 ## 许可
 

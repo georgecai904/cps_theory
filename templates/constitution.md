@@ -21,9 +21,9 @@ Write engineering instructions, preferences, findings, workflows, code, comments
 
 ## CPS Principles
 
-- **C · Core AI Agent**. The agent coordinates, directs creative work, and checks quality. Any capability, including the agent, may execute tasks.
-- **P · Plus for Agent**. All packages share the capability library in `../cps-theory/armory/`. Check `CPS_HOME` if the parent package is elsewhere. Read each capability card before use.
-- **S · Split for Purpose**. Keep the engineering package lightweight and focused on workflows and preferences.
+- **C · Core**. The agent coordinates, directs creative work, and checks quality. Any capability, including the agent, may execute tasks.
+- **P · Plus**. All packages share the capability library in `../cps-theory/armory/`. Check `CPS_HOME` if the parent package is elsewhere. Read each capability card before use.
+- **S · Split**. Keep the engineering package lightweight and focused on workflows and preferences.
 
 ## Nonnegotiable Rules
 
