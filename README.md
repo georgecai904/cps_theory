@@ -31,7 +31,7 @@
 
 **Harness 把这一步的结果带回下一次判断，CPS 把这一次的经验带到下一次工作。**
 
-## [CPS 法则](00_cps_laws.md) · 理解 v2.4
+## [CPS 法则](00_cps_laws.md) · 理解 v2.5
 
 - **C · Core AI Agent**：我们以 Claude Code 为核心，看重它的 Harness（智能体运行机制）。模型判断下一步，Harness 加载宪法、调用工具和技能、把子任务交给子 Agent，再带回结果，模型据此修正或交付
 - **P · Plus for Agent**：只给 Agent 做加法，三方接口、命令行工具集中放进武器库，所有项目共用
@@ -87,6 +87,27 @@ cd ~/CPS/cps-theory && python3 tools/create_package.py coffee-video --产出 "�
 
 工程包只放文档和脚本，进 git，越用越准；输出包放素材和过程，用过即弃；发布包放等你动手处理的最终交付。
 
+## 从哪个包打开
+
+| | 文档包 | 工程包 | 程序包 |
+|---|---|---|---|
+| 装什么 | 想法、调研、决策 | 稳定的流程（SOP） | 数据和页面 |
+| 什么时候建 | 开始探索时 | 基础流程跑通后 | 需要存数据、有页面可看时 |
+| 什么时候打开 | 调研、调整系统、设计工作流 | 平时稳定执行 | 看数据；Agent 通过 MCP 调用 |
+
+三个包都围着一个 SOP 转，以做自媒体为例：
+
+| 内容发布 SOP | 在哪个包 | 做什么 |
+|---|---|---|
+| **执行 SOP**：每次更新都照着做 | 工程包 | 选题、写稿、做封面、排版、发布，每次步骤和标准一样 |
+| **想清楚 SOP 怎么做** | 文档包 | 调研读者关心什么、同行怎么做，定下账号定位、选题标准和文风，再写进工程包 |
+| **承载 SOP 的数据并汇报** | 程序包 | 存下每篇内容的选题、发布时间和数据；看板汇报更新进度、哪类选题受欢迎、哪篇涨粉多 |
+| **改进 SOP** | 回到文档包 | 看板显示某类选题没人看，就回来查原因、调整方向，再改工程包 |
+
+数据平台按大场景切分，不混成一个大系统。同一篇内容，内容平台看多少人读、涨了多少粉，财务平台看制作花了多少、带来多少收入；问「哪类选题值得多做」，AI 通过 MCP 从两边取数，算完给建议，人来拍板。
+
+这个仓库带工程包的模板，文档包和程序包按你的需要自己建。
+
 ## 一个循环
 
 <p align="center"><img src="images/loop.jpg" alt="接单 → 规划 → 派工 → 自查 → 交付 → 回流" width="100%"></p>
@@ -133,7 +154,7 @@ cd ~/CPS/cps-theory && git pull
 
 The model reasons. The harness turns decisions into actions and brings back feedback. CPS saves verified methods so the next project can reuse them.
 
-CPS Theory is a way of working with AI agents to get the most value from them. It is not a template or a skill. It has three parts: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
+CPS Theory is a way of working with AI agents to get the most value from them. It is not a template or a skill. It has three parts: **C**ore AI Agent (we use Claude Code because its harness lets the model act, inspect results and correct mistakes), **P**lus for Agent (tools and APIs live in one shared armory), **S**plit for Purpose (projects keep only workflows and preferences; outputs live elsewhere). Claude Code supplies the mechanisms for remembering (CLAUDE.md, auto memory, skills and hooks). CPS decides what is worth keeping, where it lives and how it travels across devices through Git. Ideas and research start in a document package, stable workflows run from a project package, and data and dashboards live in program packages, one per major business area, which the agent reaches through MCP. All three revolve around one SOP. Take a content creator: the project package runs the publishing SOP the same way every time (pick a topic, write, design the cover, lay out, publish). The document package is where you research your readers and peers and settle positioning, topic criteria and voice. The program package stores the data each piece produces and reports it on a dashboard: what is scheduled, which topics land, which posts bring followers. When the dashboard shows a type of topic falling flat, you go back to the document package, rethink it, then update the project package. To start, open Claude Code in an empty folder and paste [PROMPT.md](PROMPT.md), a short structured prompt. Docs are in Chinese.
 
 ## 许可
 
