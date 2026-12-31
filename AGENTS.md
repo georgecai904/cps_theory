@@ -7,7 +7,7 @@ Read this file first on every task. Keep the parent lean. Use `00_glossary.md` f
 - `00_cps_laws.md` defines the principles.
 - `00_glossary.md` defines canonical terms. Register new terms before using them.
 - `00_user_guide.md` covers creation, daily work, lessons, capabilities, reviewers and upgrades.
-- `PROMPT.md` is the starter prompt: paste it into Claude Code in an empty folder to set up CPS as mind, instruments and craft.
+- `PROMPT.md` is the starter prompt: paste it into Claude Code in an empty folder to build the mother package directly.
 - `PROMPT_ADDON.md` adds a document package or a program package to an existing CPS.
 - `templates/` provides the constitution, `preferences.md`, `decisions.md`, gitignore and the helpers `tools/paths.py` and `tools/record_changes.py`.
 - `scenarios/` holds one `scenario.md` workflow per scenario.
